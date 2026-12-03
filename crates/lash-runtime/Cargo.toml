@@ -1,0 +1,16 @@
+[package]
+name = "lash-runtime"
+description = "lash 求值器与结构化值管道"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+lash-types.workspace = true
+lash-pal.workspace = true
+lash-cap.workspace = true
+thiserror.workspace = true
+serde.workspace = true

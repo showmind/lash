@@ -1,0 +1,14 @@
+[package]
+name = "lash-check"
+description = "lash 静态检查（两阶段 check）"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+lash-parser.workspace = true
+lash-types.workspace = true
+thiserror.workspace = true

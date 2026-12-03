@@ -1,0 +1,41 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/lash-lexer",
+    "crates/lash-parser",
+    "crates/lash-types",
+    "crates/lash-check",
+    "crates/lash-runtime",
+    "crates/lash-pal",
+    "crates/lash-cap",
+    "crates/lash-cli",
+]
+
+[workspace.package]
+version = "0.0.0"
+edition = "2021"
+rust-version = "1.75"
+license = "Apache-2.0"
+repository = "https://github.com/OWNER/lash"
+authors = ["lash contributors"]
+
+[workspace.dependencies]
+# 内部
+lash-lexer = { path = "crates/lash-lexer" }
+lash-parser = { path = "crates/lash-parser" }
+lash-types = { path = "crates/lash-types" }
+lash-check = { path = "crates/lash-check" }
+lash-runtime = { path = "crates/lash-runtime" }
+lash-pal = { path = "crates/lash-pal" }
+lash-cap = { path = "crates/lash-cap" }
+
+# 外部（按需启用，保持精简）
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+thiserror = "2"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

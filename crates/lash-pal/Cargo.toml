@@ -1,0 +1,12 @@
+[package]
+name = "lash-pal"
+description = "lash 平台抽象层（路径/进程/信号/文件系统）"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+thiserror.workspace = true

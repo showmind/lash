@@ -1,0 +1,13 @@
+[package]
+name = "lash-cap"
+description = "lash 能力式权限"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+serde.workspace = true

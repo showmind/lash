@@ -1,0 +1,36 @@
+# Rust
+/target/
+**/*.rs.bk
+*.pdb
+
+# 构建产物
+/dist/
+/build/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# 编辑器 / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 本地临时与调试
+*.log
+/tmp/
+/scratch/
+.agent-teams/
+
+# 敏感信息（永不入库）
+.env
+.env.*
+*.pem
+*.key
+secrets/
